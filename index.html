@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="he">
+<html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -8,25 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Rubik:wght@400;500;600;700&display=swap">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;padding:0}
-img{max-width:100%}
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;padding:0}img{max-width:100%}
 :root {
   --bg: #f3f7f5; --paper: #ffffff; --ink: #14231d; --muted: #5a6b64; --line: #dbe5e0;
   --ocean: #1b5f8c; --ocean-soft: #dcebf5; --laurel: #2e7d4f; --laurel-soft: #dcefe3;
   --coral: #d9493a; --coral-soft: #fbe2de; --sun: #e9a400; --sun-soft: #fff2cc; --plum: #6d4bb8; --plum-soft: #ebe3f8;
   --hero1: #0e3550; --hero2: #1b5f8c; --hero-ink: #f6fbff;
   --display: "Frank Ruhl Libre", Georgia, serif; --body: "Rubik", system-ui, sans-serif;
-  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+@media (prefers-color-scheme: dark) { :root {
   --bg: #0f1714; --paper: #18221e; --ink: #e9f1ed; --muted: #9fb0a8; --line: #2a3832;
   --ocean-soft: #13293a; --laurel-soft: #12291c; --coral-soft: #3a1c18; --sun-soft: #352a0b; --plum-soft: #261d38;
-  --hero1: #081c2a; --hero2: #0f3d5c; color-scheme: dark; } }
-:root[data-theme="dark"] {
-  --bg: #0f1714; --paper: #18221e; --ink: #e9f1ed; --muted: #9fb0a8; --line: #2a3832;
-  --ocean-soft: #13293a; --laurel-soft: #12291c; --coral-soft: #3a1c18; --sun-soft: #352a0b; --plum-soft: #261d38;
-  --hero1: #081c2a; --hero2: #0f3d5c; color-scheme: dark; }
+  --hero1: #081c2a; --hero2: #0f3d5c; color-scheme: dark; } .warn { color: var(--sun) !important; } }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
 .wrap { direction: rtl; text-align: right; max-width: 1080px; margin: 0 auto; padding-block: 20px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 30px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; text-wrap: balance; }
@@ -35,9 +29,7 @@ h2 .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
 p { margin: 0; }
 .muted { color: var(--muted); }
 .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
-.tnum { font-variant-numeric: tabular-nums; }
 section { display: grid; gap: 14px; }
-
 .hero { background: linear-gradient(135deg, var(--hero1), var(--hero2)); color: var(--hero-ink); border-radius: 22px; padding: 26px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; position: relative; overflow: hidden; }
 .hero::before { content: ""; position: absolute; inset-inline-start: -80px; bottom: -120px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(233,164,0,.35) 0 30%, transparent 31%), radial-gradient(circle, rgba(46,125,79,.4) 0 55%, transparent 56%); pointer-events: none; }
 .eyebrow { font-size: 13px; letter-spacing: .04em; color: var(--sun); font-weight: 600; }
@@ -53,10 +45,8 @@ section { display: grid; gap: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 12px; background: rgba(255,255,255,.12); border-radius: 999px; padding: 3px 10px; }
 .weather a { color: var(--sun); font-weight: 600; text-decoration: none; }
-.weather a:hover { text-decoration: underline; }
 .badge { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(255,255,255,.2); }
 .wnote { font-size: 12px; opacity: .75; }
-
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
 .verdict { border-inline-start: 6px solid var(--laurel); }
 .review { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; }
@@ -69,18 +59,13 @@ section { display: grid; gap: 14px; }
 .ok { background: var(--laurel-soft); color: var(--laurel); }
 .warn { background: var(--sun-soft); color: #8a6200; }
 .bad { background: var(--coral-soft); color: var(--coral); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .warn { color: var(--sun); } }
-:root[data-theme="dark"] .warn { color: var(--sun); }
-
 .hl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; }
 .hl .card { border-top: 6px solid var(--accent); }
 .k { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .03em; }
 .hl h3 { font-size: 19px; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; }
 .links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--ocean); }
-.links a:hover { border-color: var(--ocean); }
 .hl ul, .day ul { margin: 0; padding-inline-start: 18px; color: var(--muted); }
-
 .days { display: grid; gap: 12px; }
 .day { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: grid; grid-template-columns: 120px 1fr; }
 .dhead { background: var(--accent); color: #fff; padding: 14px; display: grid; align-content: start; gap: 2px; }
@@ -94,7 +79,6 @@ section { display: grid; gap: 14px; }
 .sched li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; }
 .sched .t { font-weight: 700; color: var(--accent); direction: ltr; text-align: right; font-variant-numeric: tabular-nums; }
 .tip { font-size: 13px; background: var(--sun-soft); border-radius: 10px; padding: 8px 10px; }
-
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
 .list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .item { display: grid; grid-template-columns: 24px 1fr auto; gap: 10px; align-items: start; padding: 10px 12px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); cursor: pointer; }
@@ -105,7 +89,6 @@ section { display: grid; gap: 14px; }
 .progress { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
 .progress span { display: block; height: 100%; background: var(--laurel); width: 0; transition: width .3s; }
 .sync { font-size: 12px; color: var(--muted); }
-
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 th, td { text-align: right; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-size: 12px; color: var(--muted); font-weight: 700; }
@@ -128,14 +111,14 @@ a { color: var(--ocean); }
   <div>
     <div class="eyebrow">גלעד ומרים · חופשה זוגית · 6 ימי מסלולים</div>
     <h1>מדיירה: מסלולים, חג וזיקוקים</h1>
-    <p class="sub">25 בדצמבר 2026 – 2 בינואר 2027 · שני בסיסים במדיירה (Santo da Serra במזרח, Arco da Calheta במערב) ולילה אחד בפרנקפורט בדרך הביתה.</p>
+    <p class="sub">25 בדצמבר 2026 – 2 בינואר 2027 · שני בסיסים במדיירה (Santo da Serra במזרח, Estreito da Calheta במערב) ולילה אחד בפרנקפורט בדרך הביתה.</p>
     <div class="count" id="countdown"><b>—</b><span>ימים להמראה</span></div>
   </div>
   <aside class="weather" aria-label="מזג האוויר">
-    <div class="wtop"><strong>מזג האוויר בפונשל</strong><span class="badge" id="wbadge">ממוצע דצמבר</span></div>
-    <div class="temps"><span class="big" id="whi">20°</span><span class="lo" id="wlo">15° בלילה</span></div>
-    <div class="chips" id="wfacts"><span class="chip">גשם ב-~16 ימים בחודש</span><span class="chip">בהרים קר ב-10–15° יותר</span><span class="chip">זריחה ~08:05</span></div>
-    <p class="wnote" id="wnote">תחזית אמיתית לתאריכים תופיע כאן מאמצע דצמבר. בפסגות (1,800 מ׳) יכול להיות קרוב לאפס עם רוח.</p>
+    <div class="wtop"><strong>מזג האוויר בפונשל</strong><span class="badge">ממוצע דצמבר</span></div>
+    <div class="temps"><span class="big">20°</span><span class="lo">15° בלילה</span></div>
+    <div class="chips"><span class="chip">גשם ב-~16 ימים בחודש</span><span class="chip">בהרים קר ב-10–15° יותר</span><span class="chip">זריחה ~08:05</span></div>
+    <p class="wnote">בפסגות (1,800 מ׳) יכול להיות קרוב לאפס עם רוח.</p>
     <a href="https://www.holiday-weather.com/funchal/" target="_blank" rel="noopener">מזג האוויר בפונשל עכשיו ←</a>
   </aside>
 </section>
@@ -143,24 +126,27 @@ a { color: var(--ocean); }
 <section id="review">
   <h2><span class="dot" style="background:var(--laurel)"></span>סקירת התוכנית</h2>
   <div class="card verdict">
-    <p><b>התוכנית טובה ומבוססת היטב:</b> כל הטיסות והמלונות תואמים לאישורי ההזמנה, החלוקה לשני בסיסים חכמה, וההחלטה להישאר ב-Engenho Velho ב-31.12 נכונה. יש 3 דברים שחייבים לתקן, וכמה שכדאי לשפר.</p>
+    <p><b>התוכנית טובה ומבוססת היטב:</b> כל הטיסות והמלונות תואמים לאישורי ההזמנה והחלוקה לשני בסיסים חכמה. <b>עדכון 15.11:</b> Atrio אישר שהמקדמה התקבלה, וההזמנה הכפולה ב-Engenho Velho בוטלה בחינם. הלינה במדיירה סגורה. <b>עדכון 12.12:</b> PR9 (28.12) ו-PR16 (31.12) סגורים כרגע, וגם הגיבוי PR14. התוכנית עודכנה: PR18 ב-28.12 ו-PR22 + PR15 ב-31.12. Atrio ענו: ארוחת NYE ב-18:00, פיקניק מסדרים במקום.</p>
   </div>
   <div class="review">
     <div class="rcol">
       <h3><span class="pill bad">לתקן</span></h3>
-      <div class="finding" style="--tone:var(--coral)"><b>הרשמה למסלולים חובה מ-2026</b><p>כל מסלול PR דורש הזמנה ב-SIMplifica לכל אדם, לכל מסלול, ליום, עם חלון כניסה של 30 דק׳. €4.50 למסלול, PR1 €10.50. כדאי להזמין ברגע שנפתח, במיוחד PR1, PR8 ו-PR6.</p></div>
+      <div class="finding" style="--tone:var(--coral)"><b>הרשמה למסלולים חובה מ-2026</b><p>כל מסלול PR דורש הזמנה ב-SIMplifica לכל אדם, לכל מסלול, ליום, עם חלון כניסה של 30 דק׳. €4.50 למסלול, PR1 €10.50. גלעד מזמין בעצמו (לא דרך Atrio). כדאי להזמין ברגע שנפתח, במיוחד PR1, PR8 ו-PR6.</p></div>
       <div class="finding" style="--tone:var(--coral)"><b>Hilton פרנקפורט מוזמן ל-1 מבוגר</b><p>לשנות ל-2 מבוגרים. ביטול חינם עד 27.12, כך שאפשר לבדוק מחיר מעודכן.</p></div>
-      <div class="finding" style="--tone:var(--coral)"><b>הרכב מוזמן, אבל עם כיסוי בסיסי בלבד</b><p>Dollar דרך DiscoverCars (D015438181), בדלפק Hertz. פיקדון €1,100 בכרטיס אשראי על שמך. בדרך כלל אתה לוקח כיסוי מלא, כאן אין. בתוכנית הרכב מסומן ״להזמין״, אבל הוא כבר מוזמן.</p></div>
+      <div class="finding" style="--tone:var(--coral)"><b>הרכב מוזמן, אבל עם כיסוי בסיסי בלבד</b><p>Dollar דרך DiscoverCars (D015438181), בדלפק Hertz. פיקדון €1,100 בכרטיס אשראי על שם גלעד. כרגע אין כיסוי מלא.</p></div>
     </div>
     <div class="rcol">
       <h3><span class="pill warn">לשפר</span></h3>
-      <div class="finding" style="--tone:var(--sun)"><b>Enotel: חדר Twin (שתי מיטות)</b><p>לבקש מיטה זוגית, כמו שאישרו ב-Engenho Velho (King).</p></div>
-      <div class="finding" style="--tone:var(--sun)"><b>ארוחת בוקר ב-Engenho Velho רק 08:00–10:00</b><p>ב-29–31.12 יוצאים לפני 08:00. לבקש ארוחת בוקר ארוזה או להצטייד מראש. צ׳ק-אאוט ב-1.1 עד 11:00 (אחרי זה €30 לשעה).</p></div>
-      <div class="finding" style="--tone:var(--sun)"><b>PR1 הוא מסלול לכיוון אחד</b><p>נפתח מחדש ב-27.4.2026. לפי מדריכים מ-2026 אין הלוך-חזור, ולכן כדאי לוודא שהאפשרות הקצרה (Pedra Rija וחזרה) עדיין מותרת. ההסעה מ-Achada do Teixeira חייבת להיות מוזמנת.</p></div>
-      <div class="finding" style="--tone:var(--sun)"><b>ערב השנה החדשה</b><p>נסיעה של שעה+ חזרה אחרי חצות בעומס; הנהג נשאר פיכח. להזמין מסעדה כבר עכשיו ולחנות בצד המערבי של פונשל כדי לצאת מהר.</p></div>
+      <div class="finding" style="--tone:var(--sun)"><b>Enotel: חדר Twin (שתי מיטות)</b><p>לבקש מיטה זוגית. עדיין לא נשלחה בקשה.</p></div>
+      <div class="finding" style="--tone:var(--sun)"><b>ארוחת בוקר ב-Atrio 08:00–11:00</b><p>המטבח יכול לעזור מ-07:30, או ארוחת פיקניק שמכינים יום קודם. Atrio ענו (16.11): מכינים פיקניק בערב שלפני במקום ארוחת בוקר, מבקשים בהגעה. צ׳ק-אאוט ב-1.1 עד 11:00.</p></div>
+      <div class="finding" style="--tone:var(--sun)"><b>PR1 הוא מסלול לכיוון אחד</b><p>פתוח (מ-25.11.2026) בכיוון אחד בלבד, מ-Pico do Areeiro ל-Pico Ruivo. ההסעה מ-Achada do Teixeira חייבת להיות מוזמנת.</p></div>
+      <div class="finding" style="--tone:var(--sun)"><b>ערב השנה החדשה: ארוחה חובה ב-Atrio</b><p>תפריט NYE חובה, €50 לאדם, <b>מוגש ב-18:00</b>. אחריו יש זמן לנסוע לפונשל (~שעה), או להזמין הסעה של המלון בתשלום נוסף. הנהג נשאר פיכח; לחנות בצד המערבי של פונשל.</p></div>
     </div>
     <div class="rcol">
       <h3><span class="pill ok">מאושר</span></h3>
+      <div class="finding" style="--tone:var(--laurel)"><b>המסלולים עודכנו (12.12)</b><p>PR9 ו-PR16 סגורים לפי IFCN, וגם הגיבוי PR14. בתוכנית: 28.12 הופך ל-PR18 ו-31.12 ל-PR22 + PR15. לבדוק שוב לפני ההזמנה ב-SIMplifica.</p></div>
+      <div class="finding" style="--tone:var(--laurel)"><b>Atrio: מקדמה התקבלה</b><p>המקדמה שולמה ואושרה ב-15.11. Mini Suite ל-28.12–1.1, €164 ללילה כולל ארוחת בוקר. חזרה ב-01:30 בלילה של NYE לא בעיה, יש מפתח.</p></div>
+      <div class="finding" style="--tone:var(--laurel)"><b>Engenho Velho בוטל בחינם</b><p>אישור ביטול ב-15.11. אין יותר הזמנה כפולה.</p></div>
       <div class="finding" style="--tone:var(--laurel)"><b>טיסות 8383T4 תואמות בדיוק</b><p>כל השעות נכונות. מושבים חלון+מעבר בכל טיסה, מזוודה 23 ק״ג לכל אחד כלולה (Economy Comfort Plus).</p></div>
       <div class="finding" style="--tone:var(--laurel)"><b>השכרת הרכב פתוחה בחג המולד</b><p>הדלפק פועל 07:00–23:59, איסוף 16:00, הנחיתה 16:05. להוסיף את מספר הטיסה LH4410 להזמנה.</p></div>
       <div class="finding" style="--tone:var(--laurel)"><b>Hilton מחובר לטרמינל 1</b><p>הנחיתה מפונשל והטיסה לתל אביב שתיהן מטרמינל 1. אין צורך במונית.</p></div>
@@ -185,11 +171,11 @@ a { color: var(--ocean); }
       <span class="pill warn">לבקש מיטה זוגית</span>
     </article>
     <article class="card" style="--accent:var(--plum)">
-      <div class="k">4 לילות · מערב · Adults only</div>
-      <h3>Engenho Velho</h3>
-      <ul><li>28.12–1.1 · King · ארוחת בוקר 08:00–10:00</li><li>€808, יחויב אוטומטית</li><li>ביטול חינם עד 13.12</li></ul>
-      <div class="links"><a href="https://engenhovelho.com/" target="_blank" rel="noopener">אתר המלון ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Engenho%20Velho%20Hotel%2C%20Rua%20do%20Ledo%2021%2C%20Arco%20da%20Calheta%2C%20Madeira" target="_blank" rel="noopener">מפה ↗</a></div>
-      <span class="pill ok">הוזמן</span>
+      <div class="k">4 לילות · מערב</div>
+      <h3>Hotel Atrio</h3>
+      <ul><li>28.12–1.1 · Mini Suite · 2 מקלחות walk-in</li><li>€164 ללילה + NYE €100 + מס תיירות €16</li><li>ארוחת בוקר 08:00–11:00 או פיקניק</li><li>מקדמה שולמה ואושרה · יתרה ~€444 במלון</li><li>ארוחת NYE ב-18:00</li></ul>
+      <div class="links"><a href="https://www.atrio-madeira.com/en/hotel#lage" target="_blank" rel="noopener">אתר המלון ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta%2C%20Madeira" target="_blank" rel="noopener">מפה ↗</a></div>
+      <span class="pill ok">מקדמה אושרה</span>
     </article>
     <article class="card" style="--accent:var(--sun)">
       <div class="k">1 לילה · שדה התעופה</div>
@@ -205,9 +191,9 @@ a { color: var(--ocean); }
       <span class="pill warn">כיסוי בסיסי בלבד</span>
     </article>
     <article class="card" style="--accent:var(--laurel)">
-      <div class="k">6 ימי מסלולים · ~63 ק״מ</div>
-      <h3>PR8, PR1, PR9, PR6, PR13, PR16</h3>
-      <ul><li>הרשמה ב-SIMplifica לכל מסלול</li><li>~€75 לשניכם</li><li>גיבוי: PR14, PR11</li></ul>
+      <div class="k">6 ימי מסלולים</div>
+      <h3>PR8, PR1, PR18, PR6, PR13 + יום קל</h3>
+      <ul><li>הרשמה ב-SIMplifica לכל מסלול</li><li>~€75 לשניכם</li><li>גיבוי: PR11</li></ul>
       <span class="pill bad">להירשם</span>
     </article>
   </div>
@@ -216,7 +202,7 @@ a { color: var(--ocean); }
 <section id="itinerary">
   <h2><span class="dot" style="background:var(--coral)"></span>תוכנית יומית</h2>
   <p class="muted">26–30.12 גמישים לפי מזג האוויר: היום הצלול ביותר הולך ל-PR1.</p>
-  <div class="links"><a href="map.html">🗺️ מפת כל הטיול: מלונות ומסלולים ↗</a></div>
+  <div class="links"><a href="map.html" target="_blank" rel="noopener">🗺️ מפת כל הטיול: מלונות ומסלולים ↗</a></div>
   <div class="days">
     <article class="day" style="--accent:var(--ocean)"><div class="dhead"><span class="dn">25.12</span><span class="dw">שישי · טיסה</span></div><div class="dbody">
       <h3>טיסה והגעה ל-Santo da Serra</h3><div class="tags"><span class="tag">לינה: Enotel</span></div>
@@ -235,30 +221,31 @@ a { color: var(--ocean); }
       <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Enotel%20Santo%20da%20Serra&amp;destination=Enotel%20Santo%20da%20Serra&amp;waypoints=Pico%20do%20Areeiro&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr1" target="_blank" rel="noopener">המסלול PR1 ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--laurel)"><div class="dhead"><span class="dn">28.12</span><span class="dw">שני · מעבר</span></div><div class="dbody">
-      <h3>PR9 · Caldeirão Verde ומעבר מערבה</h3><div class="tags"><span class="tag">17.4 ק״מ</span><span class="tag">6–6.5 שעות</span><span class="tag">היום הארוך</span><span class="tag">לינה: Engenho Velho</span></div>
-      <ul class="sched"><li><span class="t">~07:00</span><span>צ׳ק-אאוט, המזוודות ברכב</span></li><li><span class="t">~08:00</span><span>תחילת PR9 מ-Queimadas</span></li><li><span class="t">~15:00</span><span>סיום, נסיעה ל-Arco da Calheta</span></li><li><span class="t">ערב</span><span>צ׳ק-אין (14:00–22:00) וארוחה במסעדת המלון</span></li></ul>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Enotel%20Santo%20da%20Serra&amp;destination=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;waypoints=Parque%20Florestal%20das%20Queimadas&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr9" target="_blank" rel="noopener">המסלול PR9 ↗</a></div>
+      <h3>PR18 · Levada do Rei ומעבר מערבה</h3><div class="tags"><span class="tag">10.6 ק״מ</span><span class="tag">~3.5 שעות</span><span class="tag">קל-בינוני</span><span class="tag">לינה: Atrio</span></div>
+      <p class="tip">PR9 סגור לפי IFCN (12.12), לכן PR18 במקומו. אם PR9 ייפתח עד אז, אפשר לחזור לתוכנית המקורית.</p>
+      <ul class="sched"><li><span class="t">~07:15</span><span>צ׳ק-אאוט, המזוודות ברכב, נסיעה ל-São Jorge (~40 דק׳)</span></li><li><span class="t">~08:00</span><span>תחילת PR18 מ-Quebradas (São Jorge)</span></li><li><span class="t">~12:00</span><span>סיום, צהריים ונסיעה ל-Estreito da Calheta</span></li><li><span class="t">16:00–16:30</span><span>צ׳ק-אין ב-Atrio. המטבח עד 21:00. לא לסמוך על GPS בכניסה, לפי הוראות המלון</span></li></ul>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Enotel%20Santo%20da%20Serra&amp;destination=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;waypoints=Levada%20do%20Rei%2C%20Quebradas%2C%20S%C3%A3o%20Jorge&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails" target="_blank" rel="noopener">המסלול PR18 ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--laurel)"><div class="dhead"><span class="dn">29.12</span><span class="dw">שלישי · מסלול</span></div><div class="dbody">
       <h3>PR6 + PR6.1 · 25 Fontes ו-Risco</h3><div class="tags"><span class="tag">~10–11 ק״מ</span><span class="tag">4–5 שעות</span><span class="tag">בינוני</span></div>
-      <ul class="sched"><li><span class="t">07:45</span><span>יציאה ל-Rabaçal (ארוחת בוקר ארוזה)</span></li><li><span class="t">~08:30</span><span>כניסה לפי החלון</span></li><li><span class="t">~13:00</span><span>סיום, צהריים ב-Ponta do Sol / Calheta</span></li></ul>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;destination=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;waypoints=Raba%C3%A7al%2C%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr6" target="_blank" rel="noopener">המסלול PR6 ↗</a></div>
+      <ul class="sched"><li><span class="t">07:45</span><span>יציאה ל-Rabaçal (פיקניק מ-Atrio)</span></li><li><span class="t">~08:30</span><span>כניסה לפי החלון</span></li><li><span class="t">~13:00</span><span>סיום, צהריים ב-Ponta do Sol / Calheta</span></li></ul>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;destination=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;waypoints=Raba%C3%A7al%2C%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr6" target="_blank" rel="noopener">המסלול PR6 ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--laurel)"><div class="dhead"><span class="dn">30.12</span><span class="dw">רביעי · מסלול</span></div><div class="dbody">
       <h3>PR13 · Vereda do Fanal</h3><div class="tags"><span class="tag">10.8 ק״מ</span><span class="tag">~4 שעות</span><span class="tag">בינוני</span><span class="tag">ערפל זה חלק מהקסם</span></div>
       <ul class="sched"><li><span class="t">07:30</span><span>יציאה, חניה ב-Fanal</span></li><li><span class="t">~08:30</span><span>מונית מוזמנת ל-Assobiadores</span></li><li><span class="t">~09:00</span><span>הליכה חזרה ל-Fanal</span></li><li><span class="t">אחה״צ</span><span>Seixal והחוף הצפוני</span></li></ul>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;destination=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;waypoints=Fanal%2C%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr13" target="_blank" rel="noopener">המסלול PR13 ↗</a></div>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;destination=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;waypoints=Fanal%2C%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr13" target="_blank" rel="noopener">המסלול PR13 ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--sun)"><div class="dhead"><span class="dn">31.12</span><span class="dw">חמישי · NYE</span></div><div class="dbody">
-      <h3>PR16 · Fajã do Rodrigues וזיקוקים בפונשל</h3><div class="tags"><span class="tag">7.8 ק״מ</span><span class="tag">~3.5 שעות</span><span class="tag">🎆 חצות</span></div>
-      <ul class="sched"><li><span class="t">~07:15</span><span>יציאה ל-Ginjas / São Vicente</span></li><li><span class="t">~11:30</span><span>סיום, חזרה למלון ומנוחה</span></li><li><span class="t">~17:00</span><span>יציאה לפונשל לפני העומס</span></li><li><span class="t">ערב</span><span>ארוחת ערב מוזמנת וטיילת</span></li><li><span class="t">00:00</span><span>זיקוקים מעל מפרץ פונשל</span></li><li><span class="t">~01:30</span><span>נסיעה חזרה ל-Arco da Calheta</span></li></ul>
-      <p class="tip">לבדוק סטטוס: לפי madeirahiking.org (עודכן 6.4.2026) PR16 סגור לתחזוקה. אם עדיין סגור, הגיבוי הוא PR14.</p>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;destination=Marina%20do%20Funchal&amp;waypoints=Ginjas%2C%20S%C3%A3o%20Vicente%7CEngenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails/pr16" target="_blank" rel="noopener">המסלול PR16 ↗</a></div>
+      <h3>PR22 + PR15 וזיקוקים בפונשל</h3><div class="tags"><span class="tag">~4.6 ק״מ בסה״כ</span><span class="tag">יום קל</span><span class="tag">🎆 חצות</span></div>
+      <ul class="sched"><li><span class="t">~08:30</span><span>PR22 Vereda do Chão dos Louros ב-Encumeada (1.9 ק״מ, שביל ביער דפנה)</span></li><li><span class="t">~10:30</span><span>PR15 Vereda da Ribeira da Janela (2.7 ק״מ), קפה ב-Porto Moniz</span></li><li><span class="t">~13:30</span><span>חזרה למלון ומנוחה</span></li><li><span class="t">18:00</span><span>ארוחת NYE ב-Atrio (חובה)</span></li><li><span class="t">אחריה</span><span>נסיעה לפונשל (~שעה), חניה בצד המערבי</span></li><li><span class="t">00:00</span><span>זיקוקים מעל מפרץ פונשל</span></li><li><span class="t">~01:30</span><span>נסיעה חזרה ל-Atrio (מפתח עצמאי)</span></li></ul>
+      <p class="tip">במקום PR16, שסגור לפי IFCN (12.12). אם ייפתח עד אז, אפשר לחזור אליו.</p>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;destination=Marina%20do%20Funchal&amp;waypoints=Encumeada%2C%20Madeira%7CRibeira%20da%20Janela%2C%20Madeira%7CHotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a><a href="https://madeirahiking.org/trails" target="_blank" rel="noopener">PR22 ו-PR15 ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--ocean)"><div class="dhead"><span class="dn">1.1</span><span class="dw">שישי · טיסה</span></div><div class="dbody">
       <h3>חזרה לפרנקפורט</h3><div class="tags"><span class="tag">לינה: Hilton FRA</span></div>
-      <ul class="sched"><li><span class="t">עד 11:00</span><span>צ׳ק-אאוט מ-Engenho Velho</span></li><li><span class="t">~12:45</span><span>נסיעה לשדה (45–50 דק׳)</span></li><li><span class="t">~14:00</span><span>החזרת רכב בדלפק Hertz, מיכל מלא</span></li><li><span class="t">16:55</span><span>LH4411 → פרנקפורט, נחיתה 22:10</span></li><li><span class="t">~22:30</span><span>הליכה מקורה ל-Hilton</span></li></ul>
-      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Engenho%20Velho%20Hotel%2C%20Arco%20da%20Calheta&amp;destination=Aeroporto%20da%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a></div>
+      <ul class="sched"><li><span class="t">עד 11:00</span><span>צ׳ק-אאוט מ-Atrio, תשלום היתרה (~€444)</span></li><li><span class="t">~12:45</span><span>נסיעה לשדה (~שעה)</span></li><li><span class="t">~14:00</span><span>החזרת רכב בדלפק Hertz, מיכל מלא</span></li><li><span class="t">16:55</span><span>LH4411 → פרנקפורט, נחיתה 22:10</span></li><li><span class="t">~22:30</span><span>הליכה מקורה ל-Hilton</span></li></ul>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hotel%20Atrio%2C%20Caminho%20dos%20Moinhos%20218%2C%20Estreito%20da%20Calheta&amp;destination=Aeroporto%20da%20Madeira&amp;travelmode=driving" target="_blank" rel="noopener">מפת היום ↗</a></div>
     </div></article>
     <article class="day" style="--accent:var(--ocean)"><div class="dhead"><span class="dn">2.1</span><span class="dw">שבת · הביתה</span></div><div class="dbody">
       <h3>פרנקפורט → תל אביב</h3>
@@ -282,7 +269,7 @@ a { color: var(--ocean); }
     <ul class="list" id="pack-list"></ul>
   </section>
 </div>
-<p class="sync" id="sync-note">הסימונים נשמרים בדפדפן הזה בלבד.</p>
+<p class="sync">הסימונים נשמרים בדפדפן הזה בלבד, ולא מופיעים אצל אחרים.</p>
 
 <section class="card" id="costs">
   <h2><span class="dot" style="background:var(--plum)"></span>עלויות</h2>
@@ -291,12 +278,12 @@ a { color: var(--ocean); }
     <tbody>
       <tr><td>טיסות 8383T4</td><td><span class="ltr">USD 2,398.14</span></td><td class="n">2,398</td><td><span class="pill ok">שולם</span></td></tr>
       <tr><td>Enotel, 3 לילות</td><td><span class="ltr">€614</span></td><td class="n">712</td><td><span class="pill ok">שולם</span></td></tr>
-      <tr><td>Engenho Velho, 4 לילות</td><td><span class="ltr">€808</span></td><td class="n">937</td><td><span class="pill warn">יחויב אוטומטית</span></td></tr>
+      <tr><td>Atrio, 4 לילות + NYE + מס</td><td><span class="ltr">€772</span></td><td class="n">896</td><td><span class="pill warn">€328 שולם · ~€444 במלון</span></td></tr>
       <tr><td>Hilton Frankfurt</td><td><span class="ltr">€176.65</span></td><td class="n">205</td><td><span class="pill warn">תשלום במלון</span></td></tr>
       <tr><td>רכב</td><td><span class="ltr">€333.71</span></td><td class="n">387</td><td><span class="pill ok">שולם</span></td></tr>
       <tr><td>הרשמות למסלולים</td><td><span class="ltr">~€75</span></td><td class="n">87</td><td><span class="pill bad">להזמין</span></td></tr>
     </tbody>
-    <tfoot><tr><td>סה״כ</td><td>לא כולל הסעות, דלק וארוחות</td><td class="n">4,727</td><td></td></tr></tfoot>
+    <tfoot><tr><td>סה״כ</td><td>לא כולל הסעות, דלק וארוחות</td><td class="n">4,686</td><td></td></tr></tfoot>
   </table></div>
   <p class="sync">אירו מומר לפי ~1.16 דולר.</p>
 </section>
@@ -306,30 +293,35 @@ a { color: var(--ocean); }
   <ul>
     <li>טיסות: Lufthansa <b class="ltr">8383T4</b></li>
     <li><a href="https://www.enotel.com/santo-da-serra" target="_blank" rel="noopener">Enotel Santo da Serra</a>: Booking.com <b class="ltr">5200092651</b> · <span class="ltr">+351 291 702 004</span></li>
-    <li><a href="https://engenhovelho.com/" target="_blank" rel="noopener">Engenho Velho</a>: Booking.com <b class="ltr">5855937615</b> · <span class="ltr">+351 291 143 380</span></li>
+    <li><a href="https://www.atrio-madeira.com/en/hotel#lage" target="_blank" rel="noopener">Hotel Atrio</a>: <span class="ltr">+351 291 820 400</span></li>
     <li><a href="https://www.hilton.com/en/hotels/fraaphi-hilton-frankfurt-airport/" target="_blank" rel="noopener">Hilton Frankfurt Airport</a>: <b class="ltr">3115509855</b> · <span class="ltr">+49 69 2601 2000</span></li>
     <li>רכב: DiscoverCars <b class="ltr">D015438181</b> · Dollar <span class="ltr">L738EBE8129</span> · <span class="ltr">+351 219 426 300</span></li>
     <li>הרשמה למסלולים: <a href="https://simplifica.madeira.gov.pt/services/78-82-259" target="_blank" rel="noopener">SIMplifica</a> · מצב מסלולים: <a href="https://visitmadeira.com/en/what-to-do/nature-seekers/notice-to-walkers-and-list-of-walks/" target="_blank" rel="noopener">Visit Madeira</a></li>
+    <li>מצב מסלולים (נבדק 12.12): <a href="https://madeirahiking.org/trail-status" target="_blank" rel="noopener">madeirahiking.org</a> · <a href="https://www.saltinourhair.com/madeira/madeira-trail-status/" target="_blank" rel="noopener">Salt in our Hair</a></li>
     <li>חוקי 2026 (מקור לא רשמי): <a href="https://madeirahiking.org/fees-booking" target="_blank" rel="noopener">madeirahiking.org</a> · <a href="https://madeirahiking.org/trails/pr1" target="_blank" rel="noopener">PR1</a></li>
     <li>ממוצעי מזג אוויר: <a href="https://www.holiday-weather.com/funchal/averages/december/" target="_blank" rel="noopener">Holiday Weather, פונשל בדצמבר</a></li>
   </ul>
 </details>
+<p class="sync">עודכן 12.12.2026</p>
 </div>
 
 <script>
+{
 const TODO = [
-  ["m1", "הרשמה למסלולים ב-SIMplifica", "לכל אחד, לכל מסלול ויום. PR1 קודם", "דחוף", "bad"],
+  ["m12", "להעביר ל-Atrio מקדמה €328", "שולם ואושר ב-15.11", "בוצע", "ok"],
+  ["m13", "לבטל את Engenho Velho", "בוטל בחינם ב-15.11", "בוצע", "ok"],
+  ["m1", "הרשמה למסלולים ב-SIMplifica", "לכל אחד, לכל מסלול ויום: PR8 26.12, PR1 27.12 (קודם), PR18 28.12, PR6+PR6.1 29.12, PR13 30.12, PR22+PR15 31.12", "דחוף", "bad"],
   ["m2", "לעדכן את Hilton ל-2 מבוגרים", "אישור 3115509855 · ביטול חינם עד 27.12", "דחוף", "bad"],
   ["m3", "להחליט על כיסוי מלא לרכב", "DiscoverCars Full Coverage או RentalCover", "דחוף", "bad"],
   ["m4", "להזמין הסעה ל-PR1", "Achada do Teixeira → Pico do Areeiro, 27.12", "לפני הטיול", "warn"],
   ["m5", "להזמין מונית ל-PR13", "Fanal → Assobiadores, 30.12 ~08:30", "לפני הטיול", "warn"],
   ["m6", "לבקש מיטה זוגית ב-Enotel", "ההזמנה היא Twin", "לפני הטיול", "warn"],
-  ["m7", "לבקש ארוחת בוקר ארוזה", "Enotel 27–28.12, Engenho Velho 29–31.12", "לפני הטיול", "warn"],
-  ["m8", "להזמין ארוחת ערב NYE בפונשל", "וארוחת חג המולד ב-25.12", "לפני הטיול", "warn"],
+  ["m7", "ארוחת בוקר ארוזה", "Enotel 27–28.12 לבקש; Atrio: מבקשים בהגעה, מכינים בערב שלפני", "לפני הטיול", "warn"],
+  ["m8", "להזמין ארוחת חג המולד ב-Enotel", "25.12 בערב. NYE כבר ב-Atrio", "לפני הטיול", "warn"],
   ["m9", "להוסיף מספר טיסה LH4410 להזמנת הרכב", "", "קטן", "ok"],
   ["m10", "ביטוח נסיעות לשניכם", "", "לפני הטיול", "warn"],
   ["m11", "צ׳ק-אין אונליין", "מ-24.12, 08:05 (23 שעות לפני)", "24.12", "ok"],
-  ["m12", "Atrio: מחכים לתשובה מ-Graça", "Mini Suite 28.12–1.1 · להחליט עד 13.12 (ביטול חינם ב-Engenho Velho)", "עד 13.12", "warn"],
+  ["m14", "לשלוח ל-Atrio את פרטי ההגעה ושאלות", "נשלח 15.11, נענה 16.11: NYE ב-18:00, פיקניק בתיאום במקום", "בוצע", "ok"],
 ];
 const PACK = [
   ["p1", "דרכונים", "בתוקף לפחות עד 2.4.2027"],
@@ -338,7 +330,7 @@ const PACK = [
   ["p4", "נעלי הליכה ומקלות", ""],
   ["p5", "שכבות חמות ומעיל רוח", "בפסגות קרוב לאפס"],
   ["p6", "מעיל גשם", "גשם בכמחצית מימי דצמבר"],
-  ["p7", "פנסי ראש", "מנהרות ב-PR1 ו-PR9"],
+  ["p7", "פנסי ראש", "מנהרות ב-PR1"],
   ["p8", "בגדי ים", "בריכה מחוממת וסאונה ב-Enotel"],
   ["p9", "מתאם לשקע אירופאי", ""],
   ["p10", "קרם הגנה ומשקפי שמש", "PR8 חשוף לגמרי"],
@@ -384,6 +376,7 @@ function countdown() {
 renderAll();
 countdown();
 setInterval(countdown, 3600000);
+}
 </script>
 </body>
 </html>
